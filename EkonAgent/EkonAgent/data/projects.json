@@ -1,0 +1,29 @@
+﻿[
+  {
+    "projectId": "P-1001",
+    "name": "Project Atlas",
+    "assignments": [
+      { "employeeId": "E001", "week": "2025-09-29" },
+      { "employeeId": "E001", "week": "2025-10-06" },
+      { "employeeId": "E002", "week": "2025-09-29" },
+      { "employeeId": "E004", "week": "2025-10-06" }
+    ]
+  },
+  {
+    "projectId": "P-1002",
+    "name": "Project Borealis",
+    "assignments": [
+      { "employeeId": "E003", "week": "2025-10-13" },
+      { "employeeId": "E006", "week": "2025-10-20" }
+    ]
+  },
+  {
+    "projectId": "P-1003",
+    "name": "Project Comet",
+    "assignments": [
+      { "employeeId": "E007", "week": "2025-09-29" },
+      { "employeeId": "E008", "week": "2025-10-06" },
+      { "employeeId": "E008", "week": "2025-10-13" }
+    ]
+  }
+]

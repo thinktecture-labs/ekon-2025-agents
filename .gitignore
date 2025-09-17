@@ -1,0 +1,10 @@
+.DS_Store
+
+bin/
+obj/
+
+state/
+
+EkonAgent/EkonAgent/log.txt
+
+EkonAgent/EkonAgent.Tests/TestResults/
