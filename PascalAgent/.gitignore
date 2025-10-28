@@ -1,0 +1,33 @@
+# FreePascal / Lazarus
+*.o
+*.ppu
+*.compiled
+*.rst
+*.rsj
+*.lps
+*.bak
+*.or
+*.a
+*.so
+*.dll
+*.dylib
+
+# Build output
+bin/
+lib/
+*.exe
+*.app
+
+# State files
+state/
+*.json.tmp
+*.json.backup_*
+
+# Logs
+log.txt
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.lpi.bak
